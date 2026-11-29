@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Rewrite the open-source section of README.md from GitHub search.
 
-Lists pull requests by USER in repositories USER does not own:
-merged ones grouped by repository, and open ones under review.
+Lists merged pull requests by USER in repositories USER does not own,
+grouped by repository.
 Only the text between the OSS:START and OSS:END markers changes.
 
     GITHUB_TOKEN=$(gh auth token) python3 scripts/update_oss.py
@@ -50,7 +50,6 @@ def pr_link(item):
 def render():
     base = f"is:pr author:{USER} -user:{USER} archived:false"
     merged = search(f"{base} is:merged")
-    in_review = search(f"{base} is:open draft:false")
 
     lines = []
     by_repo = defaultdict(list)
@@ -67,11 +66,6 @@ def render():
             prs = sorted(by_repo[repo], key=lambda i: i["closed_at"], reverse=True)
             recent = " · ".join(pr_link(i) for i in prs[:RECENT_PER_REPO])
             lines.append(f"| [{repo}](https://github.com/{repo}) | {len(prs)} | {recent} |")
-    if in_review:
-        lines.append("\n**In review**\n")
-        for item in sorted(in_review, key=lambda i: i["created_at"], reverse=True):
-            title = item["title"].replace("|", "\\|")
-            lines.append(f"- [{repo_of(item)}](https://github.com/{repo_of(item)}) {pr_link(item)}: {title}")
     return "\n".join(lines)
 
 
