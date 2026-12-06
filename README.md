@@ -7,11 +7,12 @@ I am from CMU. I work on AI Infra, best competitive VGC bot, and interesting pro
 ## Merged open-source contributions
 
 <!-- OSS:START -->
-**2 merged PRs · 1 upstream repository**
+**3 merged PRs · 2 upstream repositories**
 
 | Repository | Merged PRs | Recent PRs |
 |---|---|---|
 | [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) | 2 | [#4757](https://github.com/llm-d/llm-d-router/pull/4757) · [#4710](https://github.com/llm-d/llm-d-router/pull/4710) |
+| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 1 | [#53639](https://github.com/sgl-project/sglang/pull/53639) |
 <!-- OSS:END -->
 
 ## Formal mathematics
