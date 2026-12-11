@@ -7,12 +7,12 @@ I am from CMU. I work on AI Infra, best competitive VGC bot, and interesting pro
 ## Merged open-source contributions
 
 <!-- OSS:START -->
-**5 merged PRs · 3 upstream repositories**
+**6 merged PRs · 3 upstream repositories**
 
 | Repository | Merged PRs | Recent PRs |
 |---|---|---|
+| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 3 | [#54026](https://github.com/sgl-project/sglang/pull/54026) · [#53541](https://github.com/sgl-project/sglang/pull/53541) · [#53639](https://github.com/sgl-project/sglang/pull/53639) |
 | [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) | 2 | [#4757](https://github.com/llm-d/llm-d-router/pull/4757) · [#4710](https://github.com/llm-d/llm-d-router/pull/4710) |
-| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 2 | [#53541](https://github.com/sgl-project/sglang/pull/53541) · [#53639](https://github.com/sgl-project/sglang/pull/53639) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 1 | [#71170](https://github.com/vllm-project/vllm/pull/71170) |
 <!-- OSS:END -->
 
