@@ -7,14 +7,14 @@ I am from CMU. I work on AI Infra, best competitive VGC bot, and interesting pro
 ## Merged open-source contributions
 
 <!-- OSS:START -->
-**9 merged PRs · 4 upstream repositories**
+**10 merged PRs · 4 upstream repositories**
 
 | Repository | Merged PRs | Recent PRs |
 |---|---|---|
 | [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) | 3 | [#5205](https://github.com/llm-d/llm-d-router/pull/5205) · [#4757](https://github.com/llm-d/llm-d-router/pull/4757) · [#4710](https://github.com/llm-d/llm-d-router/pull/4710) |
 | [sgl-project/sglang](https://github.com/sgl-project/sglang) | 3 | [#54026](https://github.com/sgl-project/sglang/pull/54026) · [#53541](https://github.com/sgl-project/sglang/pull/53541) · [#53639](https://github.com/sgl-project/sglang/pull/53639) |
+| [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | 2 | [#1125](https://github.com/llm-d/llm-d-inference-sim/pull/1125) · [#1019](https://github.com/llm-d/llm-d-inference-sim/pull/1019) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 2 | [#73807](https://github.com/vllm-project/vllm/pull/73807) · [#71170](https://github.com/vllm-project/vllm/pull/71170) |
-| [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | 1 | [#1019](https://github.com/llm-d/llm-d-inference-sim/pull/1019) |
 <!-- OSS:END -->
 
 ## Formal mathematics
