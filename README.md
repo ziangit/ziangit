@@ -1,6 +1,6 @@
 ## Hi I am ziangit,
 
-I am from CMU. I work on AI Infra, best competitive VGC bot, and interesting projects.
+I am from CMU. I work on AI Infra, competitive VGC bot, and interesting projects.
 
 ---
 
